@@ -2,9 +2,9 @@ public class tenToZero
 {
     public static void main(String[] args)
     {
-        for(int x = 10; x > 10; x =- 2)
+        for(int x = 10; x > 0; x -= 2)
             {
-            System.out.println(" " + x);
+            System.out.print(" " + x);
             }
     }
 
